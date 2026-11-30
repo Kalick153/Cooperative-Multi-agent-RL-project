@@ -1,0 +1,7 @@
+# Version 1 needs PettingZoo 1.24.3 or older (newer versions renamed agent_selector)
+pettingzoo==1.24.3
+gymnasium
+torch
+numpy
+pygame
+matplotlib
