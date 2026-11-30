@@ -1,0 +1,8 @@
+numpy
+torch
+pettingzoo>=1.24
+gymnasium
+pygame
+matplotlib
+pillow
+pytest
